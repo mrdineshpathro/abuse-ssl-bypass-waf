@@ -1,0 +1,10 @@
+{
+  "target": "localhost:8443",
+  "authorize": false,
+  "allow_private_ranges": false,
+  "timeout_seconds": 5,
+  "formats": ["json", "html"],
+  "output_dir": "reports",
+  "output_prefix": "tlswaf-report",
+  "dry_run": true
+}

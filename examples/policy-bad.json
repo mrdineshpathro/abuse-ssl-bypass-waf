@@ -1,0 +1,34 @@
+{
+  "name": "example-insecure-policy",
+  "target": "legacy.example.internal",
+  "tls": {
+    "min_version": "TLSv1.0",
+    "max_version": "TLSv1.2",
+    "allow_legacy_renegotiation": true,
+    "ciphers": [
+      "TLS_RSA_WITH_RC4_128_MD5",
+      "DES-CBC3-SHA"
+    ],
+    "certificate_max_validity_days": 825
+  },
+  "headers": {
+    "strict_transport_security": {
+      "enabled": false,
+      "max_age": 0
+    },
+    "x_content_type_options": "nope",
+    "x_frame_options": "ALLOWALL",
+    "content_security_policy": ""
+  },
+  "waf": {
+    "mode": "monitor",
+    "inspect_request_body": false,
+    "allowed_methods": ["GET", "POST", "TRACE"],
+    "rate_limit": {
+      "enabled": false
+    },
+    "managed_rules": {
+      "enabled": false
+    }
+  }
+}
