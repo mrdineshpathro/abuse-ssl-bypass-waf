@@ -164,3 +164,7 @@ changed. The repository owner should make an explicit licensing decision.
 
 - Original concept/PoC: LandGrey (see [AUTHORS.md](AUTHORS.md))
 - Original article: [Bypassing Web-Application Firewalls by abusing SSL/TLS](https://0x09al.github.io/waf/bypass/ssl/2018/07/02/web-application-firewall-bypass.html)
+
+## Reporting Documentation Issues
+
+Include the relevant section and suggested correction. Never include credentials or sensitive target information.
