@@ -168,3 +168,10 @@ changed. The repository owner should make an explicit licensing decision.
 ## Reporting Documentation Issues
 
 Include the relevant section and suggested correction. Never include credentials or sensitive target information.
+
+## Documentation Contribution Checklist
+
+- Verify commands and examples for accuracy.
+- Use synthetic examples without sensitive information.
+- Run `git diff --check` before submitting changes.
+- Clearly describe documentation changes in pull requests.
