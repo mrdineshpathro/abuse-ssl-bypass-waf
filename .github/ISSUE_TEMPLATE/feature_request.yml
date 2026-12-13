@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest a defensive improvement to tlswaf
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests must align with the project's defensive scope.
+        Do not request WAF bypass/evasion, exploit payloads, or unauthorized scanning features.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      description: What defensive workflow is missing or painful?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Security / scope considerations
+      description: How does this stay defensive and safe-by-default?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
